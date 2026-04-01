@@ -116,7 +116,7 @@
                                     <td>
                                         <a href="{{ route('curso.show', $curso->id) }}"><x-css-search-loading width="30" /></a>
                                         <a href="{{ route('curso.edit', $curso->id) }}"><x-feathericon-edit width="20" /></a>
-                                         <a href="{{ route('curso.disciplinas', ['id' => $curso->id]) }}"><x-tabler-copy with="20" /></a>
+                                        <a href="{{ route('curso.disciplinas', ['id' => $curso->id]) }}"><x-tabler-copy with="20" /></a>
                                     </td>
                                 </tr>
                             @endforeach
